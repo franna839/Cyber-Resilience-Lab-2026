@@ -1,0 +1,2 @@
+# CompTia N+ Findings
+The Physical Fabric: Photos of your cabled Cisco 2960 switch. A walkthrough of your VLAN configuration. Crucial: Include a Wireshark capture file (.pcap) analysis of a DHCP handshake on your physical network.
